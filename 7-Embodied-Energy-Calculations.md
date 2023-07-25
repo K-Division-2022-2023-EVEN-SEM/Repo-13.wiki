@@ -47,13 +47,11 @@ td
 	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl65
+.xl63
 	{font-size:14.0pt;}
-.xl66
+.xl64
 	{font-size:14.0pt;
 	font-weight:700;}
-.xl67
-	{font-weight:700;}
 -->
 </style>
 </head>
@@ -73,13 +71,15 @@ Acrylic Sheet (Head) | 0.04 | 0.027 | 0.002 | 2.16 X 10^(-6) | 2.59 X 10^(-3) | 
 Acrylic Sheet (Head) | 0.027 | 0.05 | 0.002 | 2.7 X 10^(-6) | 3.24 X 10^(-3) | 1 | 2.7 X 10^(-6) | 3.24 X 10^(-3) | - | 117 | 0.37
 FOAM SHEET | 0.4 | 0.2 | 0.008 | 6.4 X 10^(-4) | 0.03968 | 2 | 12.8 X 10^(-4) | 0.07936 |   | 85 | 6.7456
 FOAM SHEET | 0.2 | 0.8 | 0.008 | 1.28 X 10^(-3) | 0.07936 | 2 | 2.56 X 10^(-3) | 0.15872 |   | 85 | 13.4912
-  |   |   |   |   |   |   |   |   |   |   | 39.5904
+NUT (2MM) |   |   |   |   | 0.0007 | 10 |   | 0.007 |   | 153 | 1.071
+NUT(4MM) |   |   |   |   | 0.0015 | 10 |   | 0.015 |   | 153 | 2.295
 
 
 
 </body>
 
 </html>
+
 
 # 7.2 Reduction In Embodied Energy
 
