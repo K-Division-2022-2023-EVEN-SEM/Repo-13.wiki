@@ -1,3 +1,4 @@
+# 7.1 Embodied Energy
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -79,3 +80,5 @@ FOAM SHEET | 0.2 | 0.8 | 0.008 | 1.28 X 10^(-3) | 0.07936 | 2 | 2.56 X 10^(-3) |
 </body>
 
 </html>
+
+# 7.2 Reduction In Embodied Energy
