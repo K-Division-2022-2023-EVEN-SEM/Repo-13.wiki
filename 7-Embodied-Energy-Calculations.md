@@ -88,4 +88,5 @@ NUT(4MM) |   |   |   |   | 0.0015 | 10 |   | 0.015 |   | 153 | 2.295
 2)We can use recycled paper board in place of foam board as it will reduce the energy by 58%.
 
 3)Alternative for L clamp
-We have to shape the required items in such a way that they fit into each other perfectly without other accessories.
+We have to shape the required items in such a way that they fit into each other perfectly without other accessories.
+That is snap fit connections
