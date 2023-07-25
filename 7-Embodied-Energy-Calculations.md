@@ -82,3 +82,7 @@ FOAM SHEET | 0.2 | 0.8 | 0.008 | 1.28 X 10^(-3) | 0.07936 | 2 | 2.56 X 10^(-3) |
 </html>
 
 # 7.2 Reduction In Embodied Energy
+
+1)We can use cellulose acrylic sheet in place of acrylic sheet.
+
+2)We can use recycled paper board in place of foam board as it will reduce the energy by 58%.
