@@ -83,7 +83,7 @@ NUT(4MM) |   |   |   |   | 0.0015 | 10 |   | 0.015 |   | 153 | 2.295
 
 # 7.2 Reduction In Embodied Energy
 
-1)We can use cellulose acrylic sheet in place of acrylic sheet by 20%
+1)We can use bamboo in place of acrylic sheet, reduces by 20%
 
 2)We can use recycled paper board in place of foam board as it will reduce the energy by 58%.
 
