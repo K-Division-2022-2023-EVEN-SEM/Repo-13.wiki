@@ -150,3 +150,6 @@ BAMBOO | 0.4 | 0.1 | 0.003 | 0.00012 | 0.06 | 1 | 97.3 | 5.838
 </body>
 
 </html>
+
+
+Instead of acrylic sheet we can use bamboo and instead of foamboard we can use paperboard.
