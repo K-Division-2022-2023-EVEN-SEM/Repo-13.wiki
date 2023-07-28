@@ -82,11 +82,71 @@ NUT(4MM) |   |   |   |   | 0.0015 | 10 |   | 0.015 |   | 153 | 2.295
 
 
 # 7.2 Reduction In Embodied Energy
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
 
-1)We can use bamboo in place of acrylic sheet, reduces by 20%
+<head>
 
-2)We can use recycled paper board in place of foam board as it will reduce the energy by 58%.
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/VIHAN/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/VIHAN/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-weight:700;}
+-->
+</style>
+</head>
 
-3)Alternative for L clamp and nut bolts. 
-We have to shape the required items in such a way that they fit into each other perfectly without other accessories.
-That is snap fit connections
+<body link="#0563C1" vlink="#954F72">
+
+
+
+CONSUMABLE | LENGTH(m) | WIDTH(m) | THICKNESS(m) | VOL | WEIGHT(kg) | QTY | MJ/kg | TOTAL EMBODIED ENERGY(MJ)
+-- | -- | -- | -- | -- | -- | -- | -- | --
+PAPER BOARD | 1 | 0.2 | 0.005 | 0.001 | 0.55 | 1 | 35.3 | 19.415
+BAMBOO | 0.4 | 0.1 | 0.003 | 0.00012 | 0.06 | 1 | 97.3 | 5.838
+
+
+
+</body>
+
+</html>
