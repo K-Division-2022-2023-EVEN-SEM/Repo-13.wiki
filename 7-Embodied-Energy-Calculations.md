@@ -152,4 +152,9 @@ BAMBOO | 0.4 | 0.1 | 0.003 | 0.00012 | 0.06 | 1 | 97.3 | 5.838
 </html>
 
 
-Instead of acrylic sheet we can use bamboo and instead of foamboard we can use paperboard.
+Instead of acrylic sheet we can use bamboo by 20%.
+Instead of foamboard we can use paperboard by 30%.
+
+Alternative for L clamp and nuts and bolts
+We have to shape the required items in such a way that they fit into each other perfectly without other accessories.
+That is snap fit connections .
