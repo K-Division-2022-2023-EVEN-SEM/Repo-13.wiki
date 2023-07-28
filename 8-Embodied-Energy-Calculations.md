@@ -1,4 +1,4 @@
-# 7.1 Embodied Energy
+# 8.1 Embodied Energy
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -81,7 +81,7 @@ NUT(4MM) |   |   |   |   | 0.0015 | 10 |   | 0.015 |   | 153 | 2.295
 </html>
 
 
-# 7.2 Reduction In Embodied Energy
+# 8.2 Reduction In Embodied Energy
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
